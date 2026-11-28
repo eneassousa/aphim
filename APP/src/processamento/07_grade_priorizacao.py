@@ -408,6 +408,12 @@ def avaliar_metodos_teste(
 
     return df_mensal, df_resumo, df_testes
 
+def fmt_br(x: float, casas: int = 0) -> str:
+    """Formata número no padrão brasileiro (ponto de milhar, vírgula decimal)."""
+    if casas == 0:
+        return f"{x:,.0f}".replace(",", ".")
+    return f"{x:,.{casas}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
 def gerar_mapa_exemplo_altamira(
     gdf_cells: gpd.GeoDataFrame,
     df_teste: pd.DataFrame,
@@ -514,9 +520,9 @@ def gerar_mapa_exemplo_altamira(
     # Anotação informativa
     texto_info = (
         f"Altamira — Setembro/2024\n"
-        f"• Total de focos observados: {focos_observados:,}\n"
-        f"• Top 10% da área selecionada: {gdf_alt_cells['top_10pct'].sum()} células (borda azul)\n"
-        f"• Focos capturados no top 10%: {focos_cap_top10:,.0f} ({pct_captura:.1f}%)\n"
+        f"• Total de focos observados: {fmt_br(focos_observados, 0)}\n"
+        f"• Top 10% da área selecionada: {fmt_br(gdf_alt_cells['top_10pct'].sum(), 0)} células (borda azul)\n"
+        f"• Focos capturados no top 10%: {fmt_br(focos_cap_top10, 0)} ({fmt_br(pct_captura, 1)}%)\n"
         f"• Pontos pretos: focos reais VIIRS"
     )
     ax.text(

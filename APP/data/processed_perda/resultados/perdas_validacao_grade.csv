@@ -1,0 +1,6 @@
+perda,melhor_combinacao,dobra_2022,dobra_2023,media,diff_poisson
+poisson,"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 600, ""min_child_weight"": 10}",52.3832,54.0085,53.1959,0.0
+tweedie_1.2,"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 300, ""min_child_weight"": 10}",52.3157,53.2367,52.7762,-0.4197
+tweedie_1.5,"{""max_depth"": 4, ""learning_rate"": 0.05, ""n_estimators"": 300, ""min_child_weight"": 1}",52.3006,53.6458,52.9732,-0.2227
+rank_pairwise,"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 600, ""min_child_weight"": 10}",50.4675,51.8061,51.1368,-2.0591
+rank_ndcg,"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 600, ""min_child_weight"": 1}",52.0178,53.2993,52.6585,-0.5374

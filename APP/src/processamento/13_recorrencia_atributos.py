@@ -40,6 +40,12 @@ logger = setup_logger("processamento_13_recorrencia_atributos")
 
 FAIXAS_NOMES = ["0", "1", "2", "3-5", "6-9", "10-12", "13-24", "25+", "nunca"]
 
+def fmt_br(x: float, casas: int = 0) -> str:
+    """Formata número no padrão brasileiro (ponto de milhar, vírgula decimal)."""
+    if casas == 0:
+        return f"{x:,.0f}".replace(",", ".")
+    return f"{x:,.{casas}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
 def get_faixa_idx(arr: np.ndarray) -> np.ndarray:
     """Mapeia o array de meses_desde_ultimo_foco para as categorias nominais padronizadas."""
     res = np.empty_like(arr, dtype=object)
@@ -477,7 +483,7 @@ def executar_analise_descritiva_parte_f(
 
     # Anotações acadêmicas nos picos
     ax.annotate(
-        f"Mês seguinte\n({freq_geral[0]:.1f}%)",
+        f"Mês seguinte\n({fmt_br(freq_geral[0], 1)}%)",
         xy=(1, freq_geral[0]),
         xytext=(3, freq_geral[0] + 1.5),
         arrowprops=dict(facecolor="#333333", arrowstyle="->", lw=1.0),
@@ -485,7 +491,7 @@ def executar_analise_descritiva_parte_f(
     )
 
     ax.annotate(
-        f"Seca seguinte\n(~12 meses: {freq_geral[11]:.1f}%)",
+        f"Seca seguinte\n(~12 meses: {fmt_br(freq_geral[11], 1)}%)",
         xy=(12, freq_geral[11]),
         xytext=(14, freq_geral[11] + 2.0),
         arrowprops=dict(facecolor="#333333", arrowstyle="->", lw=1.0),
