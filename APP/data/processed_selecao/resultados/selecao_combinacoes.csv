@@ -1,0 +1,17 @@
+combinacao,obs_t_2022,obs_t_2023,obs_t_media,prev_t1_2022,prev_t1_2023,prev_t1_media,pos_obs_t,pos_prev_t1
+"{""max_depth"": 4, ""learning_rate"": 0.05, ""n_estimators"": 300, ""min_child_weight"": 1}",51.4554,53.1428,52.2991,51.3777,54.9966,53.1872,16,15
+"{""max_depth"": 4, ""learning_rate"": 0.05, ""n_estimators"": 300, ""min_child_weight"": 10}",51.3367,53.4621,52.3994,51.2902,55.0092,53.1497,14,16
+"{""max_depth"": 4, ""learning_rate"": 0.05, ""n_estimators"": 600, ""min_child_weight"": 1}",51.8202,53.822,52.8211,51.4855,55.3987,53.4421,9,11
+"{""max_depth"": 4, ""learning_rate"": 0.05, ""n_estimators"": 600, ""min_child_weight"": 10}",51.0793,54.0154,52.5474,51.1779,55.7217,53.4498,12,10
+"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 300, ""min_child_weight"": 1}",52.1488,54.0354,53.0921,52.0562,55.4329,53.7445,4,6
+"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 300, ""min_child_weight"": 10}",52.2629,53.97,53.1165,52.4147,55.5463,53.9805,3,2
+"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 600, ""min_child_weight"": 1}",51.8063,54.2779,53.0421,51.8453,55.5204,53.6829,6,8
+"{""max_depth"": 4, ""learning_rate"": 0.1, ""n_estimators"": 600, ""min_child_weight"": 10}",52.0316,53.495,52.7633,51.9815,55.2807,53.6311,10,9
+"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 300, ""min_child_weight"": 1}",52.5925,53.5843,53.0884,51.9368,55.6368,53.7868,5,5
+"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 300, ""min_child_weight"": 10}",52.4884,53.847,53.1677,52.3591,55.8061,54.0826,2,1
+"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 600, ""min_child_weight"": 1}",51.4277,53.6715,52.5496,50.9265,55.763,53.3448,11,13
+"{""max_depth"": 6, ""learning_rate"": 0.05, ""n_estimators"": 600, ""min_child_weight"": 10}",52.3832,54.0085,53.1959,51.9501,55.9514,53.9507,1,3
+"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 300, ""min_child_weight"": 1}",51.9903,53.8275,52.9089,51.6995,55.8985,53.799,7,4
+"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 300, ""min_child_weight"": 10}",52.1641,53.6018,52.883,51.9042,55.558,53.7311,8,7
+"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 600, ""min_child_weight"": 1}",51.2841,53.4812,52.3827,51.0458,55.3473,53.1966,15,14
+"{""max_depth"": 6, ""learning_rate"": 0.1, ""n_estimators"": 600, ""min_child_weight"": 10}",51.7242,53.1352,52.4297,51.453,55.4229,53.4379,13,12
