@@ -21,7 +21,8 @@ APP/
 │   │   ├── 01_ibge.py        # Malha municipal e áreas do Pará (UF 15)
 │   │   ├── 02_firms.py       # Focos de calor NASA FIRMS (VIIRS S-NPP)
 │   │   └── 03_auditoria_inpe.py # Auditoria com INPE BDQueimadas (Sat. Referência)
-│   └── processamento/
+│   ├── processamento/
+│   └── analises/             # Análises complementares (testes estatísticos e robustez das classes) — ver src/analises/README.md
 ├── data/
 │   ├── raw/                  # Dados brutos baixados por fonte
 │   ├── interim/              # Tabelas intermediárias com dados pontuais filtrados

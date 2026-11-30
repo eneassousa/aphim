@@ -1,0 +1,189 @@
+{
+ "hibrido_B_obs": {
+  "dist": {
+   "Baixo": 51.16,
+   "Moderado": 35.88,
+   "Alto": 9.61,
+   "Crítico": 3.36
+  },
+  "cap15_media": 45.11,
+  "cap15_agregada": 41.85,
+  "floresta_media": 47.46,
+  "floresta_agregada": 42.71
+ },
+ "hibrido_B_abs_obs": {
+  "dist": {
+   "Baixo": 50.14,
+   "Moderado": 34.75,
+   "Alto": 11.05,
+   "Crítico": 4.05
+  },
+  "cap15_media": 53.42,
+  "cap15_agregada": 59.62,
+  "floresta_media": 53.58,
+  "floresta_agregada": 56.44
+ },
+ "hibrido_B_oof": {
+  "dist": {
+   "Baixo": 61.34,
+   "Moderado": 26.59,
+   "Alto": 8.77,
+   "Crítico": 3.3
+  },
+  "cap15_media": 45.25,
+  "cap15_agregada": 42.39,
+  "floresta_media": 47.57,
+  "floresta_agregada": 43.33
+ },
+ "hibrido_B_abs_oof": {
+  "dist": {
+   "Baixo": 60.24,
+   "Moderado": 25.67,
+   "Alto": 10.07,
+   "Crítico": 4.02
+  },
+  "cap15_media": 54.06,
+  "cap15_agregada": 59.7,
+  "floresta_media": 53.57,
+  "floresta_agregada": 56.45
+ },
+ "reproducao_classes_oficiais_obs_pct": 100.0,
+ "perigo_isolado": {
+  "cap15_media": 57.06,
+  "cap15_agregada": 70.04,
+  "floresta_media": 55.83
+ },
+ "perigo_x_floresta": {
+  "cap15_media": 56.0,
+  "floresta_media": 56.72
+ },
+ "mudaram_obs_para_oof_pct": 11.14,
+ "transicoes_oof_chave_externa_obs_chave_interna": {
+  "Alto": {
+   "Alto": 301,
+   "Baixo": 0,
+   "Crítico": 2,
+   "Moderado": 0
+  },
+  "Baixo": {
+   "Alto": 0,
+   "Baixo": 1768,
+   "Crítico": 0,
+   "Moderado": 352
+  },
+  "Crítico": {
+   "Alto": 0,
+   "Baixo": 0,
+   "Crítico": 114,
+   "Moderado": 0
+  },
+  "Moderado": {
+   "Alto": 31,
+   "Baixo": 0,
+   "Crítico": 0,
+   "Moderado": 888
+  }
+ },
+ "h3": {
+  "obs | moda anual | 2024": {
+   "dist": {
+    "Baixo": 38.19,
+    "Moderado": 42.36,
+    "Alto": 12.5,
+    "Crítico": 6.94
+   },
+   "entropia": 0.849
+  },
+  "obs | moda anual | 2025": {
+   "dist": {
+    "Baixo": 44.44,
+    "Moderado": 34.72,
+    "Alto": 15.28,
+    "Crítico": 5.56
+   },
+   "entropia": 0.848
+  },
+  "obs | moda da seca | 2024": {
+   "dist": {
+    "Baixo": 34.03,
+    "Moderado": 40.28,
+    "Alto": 15.97,
+    "Crítico": 9.72
+   },
+   "entropia": 0.904
+  },
+  "obs | moda da seca | 2025": {
+   "dist": {
+    "Baixo": 38.19,
+    "Moderado": 36.11,
+    "Alto": 18.06,
+    "Crítico": 7.64
+   },
+   "entropia": 0.895
+  },
+  "obs | município-mês": {
+   "dist": {
+    "Baixo": 51.16,
+    "Moderado": 35.88,
+    "Alto": 9.61,
+    "Crítico": 3.36
+   },
+   "entropia": 0.757
+  },
+  "oof | moda anual | 2024": {
+   "dist": {
+    "Baixo": 54.17,
+    "Moderado": 27.78,
+    "Alto": 9.72,
+    "Crítico": 8.33
+   },
+   "entropia": 0.809
+  },
+  "oof | moda anual | 2025": {
+   "dist": {
+    "Baixo": 57.64,
+    "Moderado": 20.83,
+    "Alto": 13.89,
+    "Crítico": 7.64
+   },
+   "entropia": 0.804
+  },
+  "oof | moda da seca | 2024": {
+   "dist": {
+    "Baixo": 36.81,
+    "Moderado": 37.5,
+    "Alto": 16.67,
+    "Crítico": 9.03
+   },
+   "entropia": 0.903
+  },
+  "oof | moda da seca | 2025": {
+   "dist": {
+    "Baixo": 45.83,
+    "Moderado": 30.56,
+    "Alto": 15.97,
+    "Crítico": 7.64
+   },
+   "entropia": 0.872
+  },
+  "oof | município-mês": {
+   "dist": {
+    "Baixo": 61.34,
+    "Moderado": 26.59,
+    "Alto": 8.77,
+    "Crítico": 3.3
+   },
+   "entropia": 0.706
+  }
+ },
+ "classes_set2024_top_perigo": {
+  "São Félix do Xingu": "Alto",
+  "Altamira": "Moderado",
+  "Novo Progresso": "Alto",
+  "Itaituba": "Moderado",
+  "Jacareacanga": "Moderado",
+  "Cumaru do Norte": "Moderado",
+  "Portel": "Crítico",
+  "Pacajá": "Crítico"
+ }
+}

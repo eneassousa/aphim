@@ -381,6 +381,7 @@ def main():
     res_mensal_mun_list = []
     res_mensal_grade_list = []
     predicoes_mun_t25 = None
+    predicoes_mun_t23 = None
     predicoes_grade_t25 = None
     predicoes_grade_t23 = None
 
@@ -405,6 +406,8 @@ def main():
 
         if regime_nome == "T25":
             predicoes_mun_t25 = df_eval_mun.copy()
+        elif regime_nome == "T23":
+            predicoes_mun_t23 = df_eval_mun.copy()
 
         # Avaliar Captura@15 mensal no município
         top15_muns_por_mes = {}
@@ -654,6 +657,11 @@ def main():
     predicoes_mun_t25.to_parquet(res_dir / "teste2026_predicoes_municipio.parquet", index=False)
     predicoes_grade_t25.to_parquet(p_t25_grade, index=False)
     logger.info("Predições T25 salvas em parquet.")
+
+    if predicoes_mun_t23 is not None:
+        p_t23_mun = res_dir / "teste2026_predicoes_municipio_T23.parquet"
+        predicoes_mun_t23.to_parquet(p_t23_mun, index=False)
+        logger.info(f"Predições municipais T23 salvas em '{p_t23_mun}'.")
 
     if predicoes_grade_t23 is not None:
         p_t23_grade = res_dir / "teste2026_predicoes_grade_T23.parquet"

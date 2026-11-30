@@ -1,0 +1,4 @@
+cenario,aceit_media,top15_sobreposicao,hibB_total,pct_hibB_total_abaixo,hibB_floresta,pct_hibB_floresta_abaixo,entropia,pct_entropia_acima_wcama,pct_sorteios_w_perigo_le_025
+vuln_ordinal,89.7,"[9.54, 13.79, 14.04]","[42.33, 44.13, 45.05]",100.0,"[43.1, 45.65, 47.25]",100.0,"[0.63, 0.76, 0.76]",100.0,0.0
+vuln_livre,81.9,"[7.08, 8.79, 13.92]","[32.66, 44.03, 49.33]",100.0,"[35.85, 44.12, 48.43]",100.0,"[0.56, 0.65, 0.76]",84.7,0.0
+todos_livres,71.2,"[2.38, 7.71, 13.71]","[11.48, 35.78, 49.52]",98.3,"[13.53, 38.64, 49.25]",98.3,"[0.43, 0.58, 0.85]",56.0,57.7
