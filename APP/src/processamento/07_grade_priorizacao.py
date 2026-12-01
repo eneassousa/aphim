@@ -419,7 +419,8 @@ def gerar_mapa_exemplo_altamira(
     df_teste: pd.DataFrame,
     focos_parquet_path: Path,
     mun_gpkg_path: Path,
-    out_png_path: Path
+    out_png_path: Path,
+    para_texto: bool = False
 ):
     """
     Gera o mapa cartográfico de exemplo para Altamira em 2024-09:
@@ -481,6 +482,7 @@ def gerar_mapa_exemplo_altamira(
     vmax = max(vmax, 10.0)
     norm = mcolors.PowerNorm(gamma=0.5, vmin=0, vmax=vmax)
 
+    label_barra = "Focos previstos por célula" if para_texto else "Focos Previstos pelo XGBoost (count:poisson)"
     choro = gdf_alt_cells.plot(
         column="pred_xgb",
         ax=ax,
@@ -490,7 +492,7 @@ def gerar_mapa_exemplo_altamira(
         linewidth=0.3,
         legend=True,
         legend_kwds={
-            "label": "Focos Previstos pelo XGBoost (count:poisson)",
+            "label": label_barra,
             "orientation": "horizontal",
             "shrink": 0.65,
             "pad": 0.03
@@ -517,29 +519,30 @@ def gerar_mapa_exemplo_altamira(
             zorder=4
         )
 
-    # Anotação informativa
-    texto_info = (
-        f"Altamira — Setembro/2024\n"
-        f"• Total de focos observados: {fmt_br(focos_observados, 0)}\n"
-        f"• Top 10% da área selecionada: {fmt_br(gdf_alt_cells['top_10pct'].sum(), 0)} células (borda azul)\n"
-        f"• Focos capturados no top 10%: {fmt_br(focos_cap_top10, 0)} ({fmt_br(pct_captura, 1)}%)\n"
-        f"• Pontos pretos: focos reais VIIRS"
-    )
-    ax.text(
-        0.03, 0.03, texto_info,
-        transform=ax.transAxes,
-        fontsize=9.5,
-        fontweight="medium",
-        bbox=dict(boxstyle="round,pad=0.6", facecolor="white", edgecolor="#adb5bd", alpha=0.92),
-        zorder=5
-    )
+    if not para_texto:
+        # Anotação informativa
+        texto_info = (
+            f"Altamira — Setembro/2024\n"
+            f"• Total de focos observados: {fmt_br(focos_observados, 0)}\n"
+            f"• Top 10% da área selecionada: {fmt_br(gdf_alt_cells['top_10pct'].sum(), 0)} células (borda azul)\n"
+            f"• Focos capturados no top 10%: {fmt_br(focos_cap_top10, 0)} ({fmt_br(pct_captura, 1)}%)\n"
+            f"• Pontos pretos: focos reais VIIRS"
+        )
+        ax.text(
+            0.03, 0.03, texto_info,
+            transform=ax.transAxes,
+            fontsize=9.5,
+            fontweight="medium",
+            bbox=dict(boxstyle="round,pad=0.6", facecolor="white", edgecolor="#adb5bd", alpha=0.92),
+            zorder=5
+        )
 
-    ax.set_title(
-        "APHIM — Priorização Espacial em Nível 2 (Grade 10 km)\nMunicípio de Altamira (PA) — Setembro de 2024",
-        fontsize=12,
-        fontweight="bold",
-        pad=12
-    )
+        ax.set_title(
+            "APHIM — Priorização Espacial em Nível 2 (Grade 10 km)\nMunicípio de Altamira (PA) — Setembro de 2024",
+            fontsize=12,
+            fontweight="bold",
+            pad=12
+        )
     ax.set_axis_off()
     plt.tight_layout()
 
